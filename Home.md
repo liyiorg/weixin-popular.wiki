@@ -14,3 +14,6 @@ weixin-popular 包括微信公众平台基础API与支付API,提供便捷的API�
 * [QrcodeAPI](https://github.com/liyiorg/weixin-popular/wiki/QrcodeAPI) 二维码
 * [SnsAPI](https://github.com/liyiorg/weixin-popular/wiki/SnsAPI) 网签授权
 * [UserAPI](https://github.com/liyiorg/weixin-popular/wiki/UserAPI) 用户管理
+
+## 服务端
+* [消息事件接收](https://github.com/liyiorg/weixin-popular/wiki/消息事件接收)
