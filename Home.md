@@ -19,6 +19,6 @@ weixin-popular 包括微信公众平台基础API与支付API,提供便捷的API�
 ## 服务端
 * [消息事件接收](https://github.com/liyiorg/weixin-popular/wiki/消息事件接收)
 
-## 参考资料:
+## 参考资料
 * [微信公众平台开发者文档](http://mp.weixin.qq.com/wiki/index.php)
 * [微信支付文档](http://mp.weixin.qq.com/cgi-bin/readtemplate?t=business/faq_tmpl&lang=zh_CN)
