@@ -1,4 +1,5 @@
-##API List
+# [Home](https://github.com/liyiorg/weixin-popular/wiki)
+## API List
 * [TokenAPI](https://github.com/liyiorg/weixin-popular/wiki/TokenAPI) access_token 获取
 * [MediaAPI](https://github.com/liyiorg/weixin-popular/wiki/MediaAPI) 多媒体上传下载
 * [MenuAPI](https://github.com/liyiorg/weixin-popular/wiki/MenuAPI) 菜单
