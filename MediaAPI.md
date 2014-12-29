@@ -3,6 +3,5 @@
 
 ## Example
 ```java
-    MediaAPI mediaAPI = new MediaAPI();
-    mediaAPI.mediaUpload("access_token",MediaType.image,File or InputStream or URI);
+    MediaAPI.mediaUpload("access_token",MediaType.image,File or InputStream or URI);
 ```
