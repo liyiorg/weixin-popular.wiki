@@ -28,7 +28,7 @@ MessageAPI.messageMassSendall(access_token,imageMessage);
 //access_token
 String access_token = "";
 
-//根据openId 群发--------------
+//根据openId 群发
 //文本群发
 MassTextMessage textMessage2 = new MassTextMessage("openId 列表群发文本消息");
 textMessage2.setTouser(new HashSet<String>());
