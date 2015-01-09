@@ -15,7 +15,6 @@ MessageAPI.messageMassSendall(access_token, textMessage);
 
 //媒体类型
 //先上传图片文件 获取media_id
-//MessageAPI.mediaUploadnews(access_token, articles);
 String media_id = "";
 MassImageMessage imageMessage = new MassImageMessage(media_id);
 imageMessage.setFilter(new Filter(false,gid));
@@ -35,4 +34,12 @@ textMessage2.setTouser(new HashSet<String>());
 textMessage2.getTouser().add("openid_1");
 textMessage2.getTouser().add("openid_2");
 MessageAPI.messageMassSend(access_token,textMessage2);
+
 ```
+
+#### 群发media_id 来源方式
+* 图文消息 MessageAPI.mediaUploadnews
+* 视频 MessageAPI.mediaUploadvideo
+* 语音 MediaAPI.mediaUpload
+* 图片 MediaAPI.mediaUpload
+
