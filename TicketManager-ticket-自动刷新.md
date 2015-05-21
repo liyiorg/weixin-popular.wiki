@@ -3,6 +3,10 @@
 //TicketManager 依赖 TokenManager，确保TokenManager.init 先被调用
 TokenManager.init(appid,secret);
 TicketManager.init(appid);
+
+
+//在程序关闭时调用,取消刷新
+TicketManager.destroyed();
 ```
 
 #### 获取 ticket 
