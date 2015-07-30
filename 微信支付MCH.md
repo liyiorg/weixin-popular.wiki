@@ -38,8 +38,9 @@ public class PayMchJsServlet extends HttpServlet{
 		Unifiedorder unifiedorder = new Unifiedorder();
 		unifiedorder.setAppid(appid);
 		unifiedorder.setMch_id(mch_id);
-		unifiedorder.setNonce_str(UUID.randomUUID().toString());
+		unifiedorder.setNonce_str(UUID.randomUUID().toString().toString().replace("-", ""));
 
+                unifiedorder.setOpenid(wx_openid);
 		unifiedorder.setBody("商品信息");
 		unifiedorder.setOut_trade_no("123456");
 		unifiedorder.setTotal_fee("1");//单位分
