@@ -2,7 +2,7 @@ MCH 退款申请API HttpClient私钥设置
 
 ```java
 
-//4.2.4 版本后可用
+//2.4.4 版本后可用
 //mch_id  商户号 
 //keyStoreFilePath 下载后的apiclient_cert.p12 文件路径 
  
