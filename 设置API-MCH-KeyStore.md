@@ -11,6 +11,5 @@
 //初始化MCH HttpClient KeyStore,仅需要调用一次。
 LocalHttpClient.initMchKeyStore(mch_id,keyStoreFilePath);
 
-//初始化后可以调用
-//LocalHttpClient.keyStoreExecuteXmlResult 方法
+
 ```
