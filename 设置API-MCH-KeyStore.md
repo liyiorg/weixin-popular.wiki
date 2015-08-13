@@ -1,4 +1,6 @@
-MCH 退款申请API HttpClient私钥设置
+#### MCH 退款申请API HttpClient私钥设置
+
+微信支付中 的退款、红包等API需要双向安全认证。LocalHttpClient.initMchKeyStore的作用是初始化相应的HttpClient,在程序初始化的时候调用一次即可。如果没有使用PayMchAPI 中退款等功能，不用调用该方法。
 
 ```java
 
