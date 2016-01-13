@@ -8,6 +8,7 @@ API 的作用是为了融合公众平台API 与 公众号第三方平台API的�
 默认API模式为公众平台。
 
 ##API调用
+2.6.0 新增功能
 ```java
    //设置默认的API模式,true 第三方平台，false 公众平台。
    API.setDefaultComponentAPI(true);
