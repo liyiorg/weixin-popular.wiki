@@ -9,7 +9,7 @@ API 的作用是为了融合公众平台API 与 公众号第三方平台API的�
 默认API模式为公众平台。
 
 ##API调用
-2.6.0 新增功能
+2.6.0 新增
 ```java
    //设置默认的API模式,1 公众号平台API,2 公众号第三方平台API
    API.defaultMode(API.MODE_POPULAR);
@@ -19,3 +19,8 @@ API 的作用是为了融合公众平台API 与 公众号第三方平台API的�
    API.mode(API.MODE_COMPONENT)
 ```
 线程模式不会覆盖默认模式，线程模式优先级高于默认模式。
+
+```java
+   //获取当前API模式
+   API.currentMode();
+```
