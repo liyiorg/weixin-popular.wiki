@@ -33,7 +33,7 @@ public class PayMchJsServlet extends HttpServlet{
 	@Override
 	protected void doPost(HttpServletRequest request, HttpServletResponse response)
 			throws ServletException, IOException {
-		//payPackage 的商品信息，总价可以通过前端传入
+		//payPackage 的商品信息,openid 可以通过sns,或事件获取。
 
 		Unifiedorder unifiedorder = new Unifiedorder();
 		unifiedorder.setAppid(appid);
