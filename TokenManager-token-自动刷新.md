@@ -13,6 +13,7 @@ public class TokenManagerListener implements ServletContextListener{
 	@Override
 	public void contextInitialized(ServletContextEvent sce) {
 		//WEB容器 初始化时调用
+		TokenManager.setDaemon(false);
 		TokenManager.init("appid", "secret");
 	}
 
