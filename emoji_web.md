@@ -3,7 +3,7 @@
 
 ```xml
 <!-- 引入css -->
-<link href="wx_imoji/emoji.css" rel="stylesheet" />
+<link href="wx_emoji/emoji.css" rel="stylesheet" />
 
 <!-- 使用API 或 EmojiUtil 解析获取HtmlTag -->
 <span class='emoji emoji1f340'></span>
