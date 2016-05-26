@@ -148,6 +148,10 @@ public class PayMchNotifyServlet extends HttpServlet{
 		MchPayNotify payNotify = XMLConverUtil.convertToObject(MchPayNotify.class,xmlData);
 		//已处理 去重
 		if(expireKey.exists(payNotify.getTransaction_id())){
+                        MchBaseResult baseResult = new MchBaseResult();
+			baseResult.setReturn_code("SUCCESS");
+			baseResult.setReturn_msg("OK");
+			response.getOutputStream().write(XMLConverUtil.convertToXML(baseResult).getBytes());
 			return;
 		}
 		//签名验证
