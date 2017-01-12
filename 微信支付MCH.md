@@ -50,12 +50,15 @@ public class PayMchJsServlet extends HttpServlet{
                 //统一下单，生成预支付订单
 		UnifiedorderResult unifiedorderResult = PayMchAPI.payUnifiedorder(unifiedorder,key);
 
-		String json = PayUtil.generateMchPayJsRequestJson(unifiedorderResult.getPrepay_id(), appid, key);
-
-		//将json 传到jsp 页面
-		request.setAttribute("json", json);
-		//示例jsp
-		request.getRequestDispatcher("pay_example.jsp").forward(request,response);
+		//@since 2.8.5  API返回数据签名验证
+		if(unifiedorderResult.getSign_status() !=null && unifiedorderResult.getSign_status()){
+			String json = PayUtil.generateMchPayJsRequestJson(unifiedorderResult.getPrepay_id(), appid, key);
+			
+			//将json 传到jsp 页面
+			request.setAttribute("json", json);
+			//示例jsp
+			request.getRequestDispatcher("pay_example.jsp").forward(request,response);
+		}
 	}
 
 
@@ -156,6 +159,9 @@ public class PayMchNotifyServlet extends HttpServlet{
 		}
 		//签名验证
 		if(SignatureUtil.validateSign(mapData,key)){
+                        //@since 2.8.5
+		        payNotify.buildDynamicField(mapData);
+
 			expireKey.add(payNotify.getTransaction_id());
 			MchBaseResult baseResult = new MchBaseResult();
 			baseResult.setReturn_code("SUCCESS");
