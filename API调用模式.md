@@ -53,3 +53,16 @@ UserAPI.userInfo(appid,openid);
 //或第三方平台调用 component_appid#authorizer_appid
 UserAPI.userInfo(component_appid#authorizer_appid,openid);
 ```
+
+## 服务商仿真测试API模式
+2.8.6 新增方式。 <br>
+
+```java
+//开启仿真测试
+PayMchAPI.sandboxnewStart()
+
+//TODO 调用PayMchAPI 中的API
+
+//关闭仿真测试
+PayMchAPI.sandboxnewEnd();
+```
