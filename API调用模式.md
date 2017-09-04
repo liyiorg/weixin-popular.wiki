@@ -58,10 +58,13 @@ UserAPI.userInfo(component_appid#authorizer_appid,openid);
 2.8.6 新增方式。 <br>
 
 ```java
+//2.8.13 获取仿真测试验签秘钥
+SandboxSignkey sandboxSignkey = PayMchAPI.sandboxnewPayGetsignkey(mch_id,key);
+
 //开启仿真测试
 PayMchAPI.sandboxnewStart()
 
-//TODO 调用PayMchAPI 中的API
+//TODO 调用PayMchAPI 中的API，并使用 sandboxSignkey.getSandbox_signkey() 替代正式环境中的支付key 。
 
 //关闭仿真测试
 PayMchAPI.sandboxnewEnd();
