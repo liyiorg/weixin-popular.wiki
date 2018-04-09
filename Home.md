@@ -1,13 +1,5 @@
 weixin-popular
 ==============
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.liyiorg/weixin-popular/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.liyiorg/weixin-popular/)
-[![GitHub release](https://img.shields.io/github/release/liyiorg/weixin-popular.svg)](https://github.com/liyiorg/weixin-popular/releases)
-[![License](https://img.shields.io/badge/license-Apache%202-4EB1BA.svg)](https://www.apache.org/licenses/LICENSE-2.0.html)
-
-微信 JAVA SDK，是微信平台（公众平台、开放平台、商户平台、服务商平台）接口服务的JAVA 实现，开发
-严格按照官方技术文档，合理划分包名、定义字段及方法，能胜任任何微信相关的业务。
-
-==============
 
 ## 使用建议
 先查看官方文档，理解交互逻辑，再查看下文的 example。
